@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: resume-rag-backend
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+  elasticsearch:
+    uris: https://192.168.124.30:9200
+    username: elastic
+    password: "123456"
+  ai:
+    vectorstore:
+      elasticsearch:
+        # 须与 qwen3-embedding 实际输出维度一致；Ollama 默认多为 4096（若模型为 2560 等请改成对应值）
+        dimensions: 4096
+        initialize-schema: true
+        index-name: resume-rag-documents
+        similarity: cosine
+    ollama:
+      base-url: http://192.168.124.11:11434
+      embedding:
+        options:
+          model: qwen3-embedding
+      chat:
+        options:
+          model: deepseek-r1
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173
+  ollama:
+    reranker-model: Krakekai/qwen3-reranker-8b
+    # 单次 /api/embed 输入条数，大模型或显存紧张时可改为 2～4
+    rerank-embed-batch-size: 4
+  rag:
+    retrieve-top-k: 24
+    rerank-top-k: 6
+    chunk-max-chars: 1200
+

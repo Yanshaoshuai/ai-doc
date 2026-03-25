@@ -1,0 +1,12 @@
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/ResumeRagApplication.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/config/AppRagProperties.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/config/WebConfig.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/controller/ApiExceptionHandler.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/controller/ResumeController.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/dto/ChatRequest.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/dto/ChatResponse.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/dto/UploadResponse.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/rag/MarkdownChunker.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/rag/OllamaRerankerClient.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/service/RagQueryService.java
+/Users/yan/Public/Dev/code/ai-doc/resume-rag-backend/src/main/java/com/example/resumerag/service/ResumeIngestService.java
